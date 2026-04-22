@@ -1,5 +1,7 @@
 import numpy as np
 
+import utils.transport
+import utils.session
 def autorl_mutate_hyperparams(hparams):
     # AutoRL: Evolutionary optimization of the RL process itself.
     # Mutation = Randomly shifting Gamma, LR, or Buffer Size
